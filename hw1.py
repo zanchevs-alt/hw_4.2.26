@@ -1,16 +1,42 @@
-# This is a sample Python script.
+"""
+Question 1 – Sound system (match-case)
+In a sound system there are volume levels from 1–10
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+1 – very quiet
+2 – quiet
+3 – low
+4 – low
+5 – medium
+6 – medium high
+7 – loud
+8 – very loud
+9 and 10 – max volume
+Tasks
 
+Input an integer from the user (1–10)
+Use match case to display the correct sound description
+If the number is not between 1–10 print invalid volume
+"""
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+volume = int(input("Enter a volume level from 1 to 10: "))
 
+match volume:
+    case 1:
+        print('very quiet')
+    case 2:
+        print('quiet')
+    case 3 | 4:
+        print('low')
+    case 5:
+        print('medium')
+    case 6:
+        print('medium high')
+    case 7:
+        print('loud')
+    case 8:
+        print('very loud')
+    case 9 | 10:
+        print('max volume')
+    case _:
+        print('invalid volume')
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
